@@ -8,7 +8,7 @@
 <a href="https://tryhackme.com/p/chamresh" target="_blank" rel="noopener noreferrer">
   <img src="thm-badge.png" alt="TryHackMe badge - chamresh" />
 </a>
-<p>Last updated: 2026-11-29 23:37 UTC</p>
+<p>Last updated: 2026-11-30 05:08 UTC</p>
 </div>
 <!-- THM-END -->
 
